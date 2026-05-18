@@ -20,13 +20,12 @@ class PamoutCode < Formula
     # end
   end
 
-  # Linux x64 binary will be added once abada-66 build completes.
-  # on_linux do
-  #   on_intel do
-  #     url "https://signup.pamout.com/bin/pamout-code-0.1.1-linux-x64"
-  #     sha256 "TODO_FILL_AFTER_BUILD"
-  #   end
-  # end
+  on_linux do
+    on_intel do
+      url "https://signup.pamout.com/bin/pamout-code-0.1.1-linux-x64"
+      sha256 "7b5bf7da03d860750139cd18a988bea10e0966a762e5ad7c3634fdeb6d5d1e6d"
+    end
+  end
 
   def install
     # The release asset is the raw binary, not an archive.

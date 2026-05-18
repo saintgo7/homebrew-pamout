@@ -29,8 +29,8 @@ Get an API key by signing up at [chat.pamout.com](https://chat.pamout.com) — s
 | Platform     | Source                          | Status                  |
 | ------------ | ------------------------------- | ----------------------- |
 | darwin-arm64 | signup.pamout.com mirror v0.1.1 | available               |
+| linux-x64    | signup.pamout.com mirror v0.1.1 | available               |
 | darwin-x64   | n/a                             | pending Intel mac build |
-| linux-x64    | building on abada-66 (PR #24)   | pending                 |
 | linux-arm64  | n/a                             | not planned for v0.1.1  |
 
 Binaries are mirrored on `signup.pamout.com/bin/` because `saintgo7/pamout-code` is a private repo (anonymous GitHub API would return 404).
