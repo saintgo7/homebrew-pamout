@@ -1,0 +1,7 @@
+# 그래프 시각화·캐시·내부 마커·타임스탬프 백업은 추적하지 않는다 (GRAPH_REPORT.md·graph.json·manifest.json만 유지)
+graph.html
+cache/
+2026-*/
+.graphify_analysis.json
+.graphify_labels.json
+.graphify_semantic_marker

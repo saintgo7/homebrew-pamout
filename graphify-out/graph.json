@@ -1,0 +1,232 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "pamout-code.rb",
+      "file_type": "code",
+      "source_file": "Formula/pamout-code.rb",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "pamout-code.rb",
+      "id": "formula_pamout_code"
+    },
+    {
+      "label": "PamoutCode",
+      "file_type": "code",
+      "source_file": "Formula/pamout-code.rb",
+      "source_location": "L2",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "pamoutcode",
+      "id": "formula_pamout_code_pamoutcode"
+    },
+    {
+      "label": ".install()",
+      "file_type": "code",
+      "source_file": "Formula/pamout-code.rb",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": ".install()",
+      "id": "formula_pamout_code_pamoutcode_install"
+    },
+    {
+      "label": ".caveats()",
+      "file_type": "code",
+      "source_file": "Formula/pamout-code.rb",
+      "source_location": "L38",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": ".caveats()",
+      "id": "formula_pamout_code_pamoutcode_caveats"
+    },
+    {
+      "label": "homebrew-pamout",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "norm_label": "homebrew-pamout",
+      "id": "readme_homebrew_pamout"
+    },
+    {
+      "label": "pamout-code",
+      "file_type": "code",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": "https://github.com/saintgo7/pamout-code",
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "norm_label": "pamout-code",
+      "id": "readme_pamout_code"
+    },
+    {
+      "label": "Pamout LLM gateway",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": "https://chat.pamout.com",
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 2,
+      "norm_label": "pamout llm gateway",
+      "id": "readme_pamout_llm_gateway"
+    },
+    {
+      "label": "GLM-5.1",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 2,
+      "norm_label": "glm-5.1",
+      "id": "readme_glm_5_1"
+    },
+    {
+      "label": "Gemma 4 31B",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 2,
+      "norm_label": "gemma 4 31b",
+      "id": "readme_gemma_4_31b"
+    },
+    {
+      "label": "Formula/pamout-code.rb",
+      "file_type": "code",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "norm_label": "formula/pamout-code.rb",
+      "id": "readme_formula_pamout_code_rb"
+    },
+    {
+      "label": "openai/codex",
+      "file_type": "code",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": "https://github.com/openai/codex",
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "norm_label": "openai/codex",
+      "id": "readme_openai_codex"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Formula/pamout-code.rb",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "formula_pamout_code",
+      "target": "formula_pamout_code_pamoutcode"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Formula/pamout-code.rb",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "formula_pamout_code_pamoutcode",
+      "target": "formula_pamout_code_pamoutcode_caveats"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Formula/pamout-code.rb",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "formula_pamout_code_pamoutcode",
+      "target": "formula_pamout_code_pamoutcode_install"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_homebrew_pamout",
+      "target": "readme_formula_pamout_code_rb"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_homebrew_pamout",
+      "target": "readme_pamout_code"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_pamout_code",
+      "target": "readme_openai_codex"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_pamout_code",
+      "target": "readme_pamout_llm_gateway"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_pamout_llm_gateway",
+      "target": "readme_gemma_4_31b"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_pamout_llm_gateway",
+      "target": "readme_glm_5_1"
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "8a141440171abdcc6cbebb240f65c1a9df8a410c"
+}
